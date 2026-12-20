@@ -6,14 +6,14 @@
 
 ## 示例源码
 
-下表直接打开红糖云服适配版本。保留原项目默认分支的仓库，适配代码位于 `codex/htyf-miniapp`。
+以下链接直接打开各仓库默认分支中的红糖云服适配版本。
 
 | 类型 | 项目 |
 | --- | --- |
-| 应用 | [BBPlayer](https://github.com/htyf-mp-demos/BBPlayer) · [漫画盒子](https://github.com/htyf-mp-demos/Breeze) · [Kazumi](https://github.com/htyf-mp-demos/Kazumi/tree/codex/htyf-miniapp) · [MusicFree](https://github.com/htyf-mp-demos/MusicFree/tree/codex/htyf-miniapp) · [影视TV](https://github.com/htyf-mp-demos/cineo-flutter) · [简单直播](https://github.com/htyf-mp-demos/simple_live/tree/codex/htyf-miniapp) · [红果视频](https://github.com/htyf-mp-demos/hongguo-drama) · [阅读](https://github.com/htyf-mp-demos/legado/tree/codex/htyf-miniapp) · [Mihon](https://github.com/htyf-mp-demos/mihon) · [知乎](https://github.com/htyf-mp-demos/zhihu-minus-minus) |
-| 插件 | [MangaReader](https://github.com/htyf-mp-demos/MangaReader/tree/codex/htyf-miniapp) · [动漫基地](https://github.com/htyf-mp-demos/plugin-animation) · [影视基地](https://github.com/htyf-mp-demos/movie/tree/codex/htyf-miniapp) · [SDK 接口演示](https://github.com/htyf-mp-demos/plugin-sdk) |
+| 应用 | [BBPlayer](https://github.com/htyf-mp-demos/BBPlayer) · [漫画盒子](https://github.com/htyf-mp-demos/Breeze) · [Kazumi](https://github.com/htyf-mp-demos/Kazumi) · [MusicFree](https://github.com/htyf-mp-demos/MusicFree) · [影视TV](https://github.com/htyf-mp-demos/cineo-flutter) · [简单直播](https://github.com/htyf-mp-demos/simple_live) · [红果视频](https://github.com/htyf-mp-demos/hongguo-drama) · [阅读](https://github.com/htyf-mp-demos/legado) · [Mihon](https://github.com/htyf-mp-demos/mihon) · [知乎](https://github.com/htyf-mp-demos/zhihu-minus-minus) |
+| 插件 | [MangaReader](https://github.com/htyf-mp-demos/MangaReader) · [动漫基地](https://github.com/htyf-mp-demos/plugin-animation) · [影视基地](https://github.com/htyf-mp-demos/movie) · [SDK 接口演示](https://github.com/htyf-mp-demos/plugin-sdk) |
 | 组件 | [Taro UI 组件示例](https://github.com/htyf-mp-demos/taro-ui-demo) |
-| 游戏 | [土豆兄弟](https://github.com/htyf-mp-demos/game-brotato/tree/codex/htyf-miniapp) · [云舟漂流记](https://github.com/htyf-mp-demos/game-cloudwake) · [SuperTux](https://github.com/htyf-mp-demos/game-supertux) · [勇者](https://github.com/htyf-mp-demos/demo-game/tree/codex/htyf-miniapp) |
+| 游戏 | [土豆兄弟](https://github.com/htyf-mp-demos/game-brotato) · [云舟漂流记](https://github.com/htyf-mp-demos/game-cloudwake) · [SuperTux](https://github.com/htyf-mp-demos/game-supertux) · [勇者](https://github.com/htyf-mp-demos/demo-game) |
 
 ## 其他社区项目
 
